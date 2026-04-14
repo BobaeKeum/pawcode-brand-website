@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>멍냥상점 - 우리 아이를 위한 모든 것</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">
+        <span class="logo__icon">🐾</span>
+        <span class="logo__text">멍냥상점</span>
+      </a>
+      <nav class="nav">
+        <ul>
+          <li><a href="#category">카테고리</a></li>
+          <li><a href="#best">베스트</a></li>
+          <li><a href="#new">신상품</a></li>
+          <li><a href="#event">이벤트</a></li>
+          <li><a href="#community">커뮤니티</a></li>
+        </ul>
+      </nav>
+      <div class="header__actions">
+        <button class="btn-icon" aria-label="검색">🔍</button>
+        <button class="btn-icon" aria-label="장바구니">🛒<span class="badge">2</span></button>
+        <a href="#login" class="btn btn--outline">로그인</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <p class="hero__eyebrow">신규 회원 10% 할인</p>
+          <h1>우리 아이의 행복,<br />한 곳에서 모두 준비하세요</h1>
+          <p class="hero__desc">엄선된 사료, 간식, 장난감, 생활용품까지<br />반려인 10만 명이 선택한 큐레이션 스토어</p>
+          <div class="hero__cta">
+            <a href="#shop" class="btn btn--primary">지금 쇼핑하기</a>
+            <a href="#event" class="btn btn--ghost">이벤트 보기 →</a>
+          </div>
+          <ul class="hero__points">
+            <li>✅ 당일 출고</li>
+            <li>✅ 무료 배송 (3만원↑)</li>
+            <li>✅ 수의사 추천</li>
+          </ul>
+        </div>
+        <div class="hero__visual">
+          <div class="hero__image">🐶</div>
+          <div class="hero__bubble hero__bubble--1">🦴</div>
+          <div class="hero__bubble hero__bubble--2">🐱</div>
+          <div class="hero__bubble hero__bubble--3">🎾</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="categories" id="category">
+      <div class="container">
+        <h2 class="section-title">카테고리별로 둘러보기</h2>
+        <div class="category-grid">
+          <a href="#" class="category-card"><span>🍖</span><p>사료</p></a>
+          <a href="#" class="category-card"><span>🍪</span><p>간식</p></a>
+          <a href="#" class="category-card"><span>🎾</span><p>장난감</p></a>
+          <a href="#" class="category-card"><span>🛁</span><p>미용</p></a>
+          <a href="#" class="category-card"><span>🏠</span><p>하우스</p></a>
+          <a href="#" class="category-card"><span>👕</span><p>의류</p></a>
+          <a href="#" class="category-card"><span>💊</span><p>건강</p></a>
+          <a href="#" class="category-card"><span>🦴</span><p>기타</p></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="products" id="best">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">이번 주 베스트</h2>
+          <a href="#" class="link-more">전체 보기 →</a>
+        </div>
+        <div class="product-grid">
+          <article class="product-card">
+            <div class="product-card__thumb"><span>🍖</span><span class="tag tag--hot">HOT</span></div>
+            <div class="product-card__body">
+              <p class="product-card__brand">내추럴코어</p>
+              <h3>유기농 연어 사료 2kg</h3>
+              <div class="product-card__price">
+                <span class="discount">25%</span>
+                <span class="price">28,500원</span>
+              </div>
+              <div class="product-card__meta">⭐ 4.9 (1,284)</div>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-card__thumb"><span>🍪</span><span class="tag tag--new">NEW</span></div>
+            <div class="product-card__body">
+              <p class="product-card__brand">펫푸드랩</p>
+              <h3>수제 오리고기 트릿 300g</h3>
+              <div class="product-card__price">
+                <span class="discount">15%</span>
+                <span class="price">12,750원</span>
+              </div>
+              <div class="product-card__meta">⭐ 4.8 (642)</div>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-card__thumb"><span>🎾</span></div>
+            <div class="product-card__body">
+              <p class="product-card__brad">콩토이</p>
+              <h3>치석 제거 라텍스 공</h3>
+              <div class="product-card__price">
+                <span class="discount">30%</span>
+                <span class="price">9,800원</span>
+              </div>
+              <div class="product-card__meta">⭐ 4.7 (2,104)</div>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-card__thumb"><span>🛏️</span><span class="tag tag--sale">SALE</span></div>
+            <div class="product-card__body">
+              <p class="product-card__brand">포근하우스</p>
+              <h3>포근 도넛 방석 (M)</h3>
+              <div class="product-card__price">
+                <span class="discount">40%</span>
+                <span class="price">23,400원</span>
+              </div>
+              <div class="product-card__meta">⭐ 4.9 (918)</div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="banner" id="event">
+      <div class="container banner__inner">
+        <div>
+          <p class="banner__eyebrow">4월 특가 이벤트</p>
+          <h2>첫 구매 <strong>10,000원</strong> 쿠폰<br />지금 받아가세요</h2>
+          <p class="banner__desc">신규 가입 시 자동 발급 · 5만원 이상 구매 시 사용 가능</p>
+        </div>
+        <a href="#join" class="btn btn--primary btn--lg">쿠폰 받기</a>
+      </div>
+    </section>
+
+    <section class="features">
+      <div class="container">
+        <h2 class="section-title">멍냥상점이 특별한 이유</h2>
+        <div class="feature-grid">
+          <div class="feature">
+            <div class="feature__icon">🧪</div>
+            <h3>검증된 원료</h3>
+            <p>모든 상품을 자체 연구소에서 검수하여 안전한 원료만 취급합니다.</p>
+          </div>
+          <div class="feature">
+            <div class="feature__icon">🚚</div>
+            <h3>빠른 배송</h3>
+            <p>오후 2시 이전 주문 시 당일 출고, 전국 24시간 내 도착.</p>
+          </div>
+          <div class="feature">
+            <div class="feature__icon">💬</div>
+            <h3>24/7 수의사 상담</h3>
+            <p>구매 회원 대상 전문 수의사와의 채팅 상담을 무료로 제공합니다.</p>
+          </div>
+          <div class="feature">
+            <div class="feature__icon">🔄</div>
+            <h3>안심 교환·환불</h3>
+            <p>개봉 후에도 7일 이내 문제 시 100% 환불을 보장합니다.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <div class="logo logo--footer">
+          <span class="logo__icon">🐾</span>
+          <span class="logo__text">멍냥상점</span>
+        </div>
+        <p class="footer__desc">우리 아이를 위한 가장 진심인 선택</p>
+      </div>
+      <div class="footer__cols">
+        <div>
+          <h4>고객센터</h4>
+          <p>평일 10:00 - 18:00</p>
+          <p class="footer__tel">1588-0000</p>
+        </div>
+        <div>
+          <h4>회사정보</h4>
+          <ul>
+            <li><a href="#">회사소개</a></li>
+            <li><a href="#">이용약관</a></li>
+            <li><a href="#">개인정보처리방침</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>소셜</h4>
+          <ul>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">YouTube</a></li>
+            <li><a href="#">Blog</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">© 2026 멍냥상점. All rights reserved.</div>
+  </footer>
+</body>
+</html>
